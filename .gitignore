@@ -1,0 +1,10 @@
+/target
+/.idea
+
+# Nix
+/result
+
+# PROGmatic profiles
+/*.dat
+# OPENmatic profiles
+/*.json
